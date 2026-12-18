@@ -57,6 +57,7 @@ Innovative tech startups based in New Zealand
 - [Sharesies](https://www.sharesies.nz/) - Investment platform making investing accessible to everyone.
 - [Hnry](https://hnry.co.nz/) - Tax and accounting service for freelancers and contractors.
 - [Volpara Health](https://www.volparahealth.com/) - AI software for breast cancer screening.
+- [Syncflow](https://syncflow.co.nz/) - Integration platform that connects Shopify, WooCommerce and Trade Me to Xero, MYOB, QuickBooks, Cin7 Core, NetSuite, HubSpot and NZ Post.
 
 ## Tech Jobs
 
