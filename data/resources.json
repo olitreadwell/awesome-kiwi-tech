@@ -48,6 +48,15 @@
                         "healthcare",
                         "ai"
                     ]
+                },
+                {
+                    "name": "Syncflow",
+                    "description": "Integration platform that connects Shopify, WooCommerce and Trade Me to Xero, MYOB, QuickBooks, Cin7 Core, NetSuite, HubSpot and NZ Post",
+                    "url": "https://syncflow.co.nz/",
+                    "tags": [
+                        "integration",
+                        "saas"
+                    ]
                 }
             ]
         },
